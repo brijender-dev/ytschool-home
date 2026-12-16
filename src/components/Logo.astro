@@ -5,27 +5,42 @@ interface Props {
 }
 
 const { className = 'h-8', variant = 'full' } = Astro.props;
+const isFull = variant === 'full';
 ---
 
-<span class:list={['logo inline-flex items-center gap-2 font-semibold tracking-tight text-foreground', className]}>
-  <img
-    class="logo__mark h-full w-auto"
-    src="/ytschool-logo.png"
-    width="32"
-    height="32"
-    alt=""
-    decoding="async"
-  />
-  {variant === 'full' && <span class="logo__wordmark text-lg font-heading">YTSchool</span>}
+<span class:list={['logo inline-flex items-center', className]}>
+  {
+    isFull ? (
+      <img
+        class="logo__full h-full w-auto"
+        src="/ytschool-logo-with-name.png"
+        width="205"
+        height="42"
+        alt="YTSchool"
+        decoding="async"
+      />
+    ) : (
+      <img
+        class="logo__mark h-full w-auto"
+        src="/ytschool-logo.png"
+        width="32"
+        height="32"
+        alt="YTSchool"
+        decoding="async"
+      />
+    )
+  }
 </span>
 
 <style>
+  .logo__full,
   .logo__mark {
     display: block;
     flex-shrink: 0;
   }
 
-  .logo__wordmark {
-    font-family: var(--font-heading);
+  /* Navy wordmark → light in dark mode; blue mark stays roughly on-brand. */
+  :global(.dark) .logo__full {
+    filter: invert(1) hue-rotate(180deg);
   }
 </style>
