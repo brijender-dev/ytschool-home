@@ -8,7 +8,7 @@ const { appUrl } = getSiteConfig();
 
 <LegalLayout
   title="Terms of Service"
-  description="Terms of Service for the YTSchool website and learning app, including Google sign-in, YouTube content, subscriptions, and acceptable use."
+  description="Terms of Service for the YTSchool website and learning app, including accounts, YouTube content, subscriptions, and acceptable use."
   canonical="/terms"
   heading="Terms of Service"
   subtitle="Please read these terms before you use the YTSchool website or learning app. By using the Service you agree to these Terms of Service."
@@ -28,7 +28,7 @@ const { appUrl } = getSiteConfig();
   </p>
   <p>
     Our <a href="/privacy">Privacy Policy</a> explains how we handle personal
-    information, including Google user data. The <a href={`${appUrl}/disclaimer`}>Disclaimer</a>, <a href={`${appUrl}/content-policy`}>Content Policy</a>, and <a href={`${appUrl}/takedown-policy`}>Takedown Policy</a> also apply to content on
+    information, including account information from sign-in. The <a href={`${appUrl}/disclaimer`}>Disclaimer</a>, <a href={`${appUrl}/content-policy`}>Content Policy</a>, and <a href={`${appUrl}/takedown-policy`}>Takedown Policy</a> also apply to content on
     the Service.
   </p>
 
@@ -49,23 +49,23 @@ const { appUrl } = getSiteConfig();
   <p>
     You must be able to form a binding contract to use the Service. The Service is
     not directed at children under 13. If you are under 18, you may use the Service
-    only with a parent or guardian’s involvement. You must use a Google account that
-    you are allowed to use.
+    only with a parent or guardian’s involvement. You must use an account that you
+    are allowed to use.
   </p>
 
-  <h2 id="accounts">3. Accounts and Google sign-in</h2>
+  <h2 id="accounts">3. Accounts and sign-in</h2>
   <p>
-    The learning app uses Google Sign-In only. You are responsible for the Google
-    account you use and for activity under your YTSchool account. Notify us promptly
-    at <a href={`mailto:${LEGAL.supportEmail}`}>{LEGAL.supportEmail}</a> if you
-    believe the account has been misused.
+    The learning app currently uses Google Sign-In. We may add other sign-in methods
+    later, including YTSchool’s own accounts. You are responsible for the account you
+    use and for activity under your YTSchool account. Notify us promptly at <a href={`mailto:${LEGAL.supportEmail}`}>{LEGAL.supportEmail}</a> if you believe
+    the account has been misused.
   </p>
   <p>
-    When you sign in with Google, Google asks you to allow YTSchool to receive basic
-    account data such as your name, email address, and profile picture. We use that
-    data as described in the Privacy Policy. You can revoke access in your Google
-    Account settings. We may suspend an account that violates these Terms or that we
-    reasonably believe is compromised.
+    When you sign in, the provider asks you to allow YTSchool to receive basic account
+    data such as your name, email address, and profile picture. We use that data as
+    described in the Privacy Policy. If you signed in with Google, you can revoke
+    access in your Google Account settings. We may suspend an account that violates
+    these Terms or that we reasonably believe is compromised.
   </p>
 
   <h2 id="licence">4. Licence to use the Service</h2>
@@ -149,7 +149,7 @@ const { appUrl } = getSiteConfig();
   <h2 id="waitlist">11. Waitlist</h2>
   <p>
     Joining the waitlist does not create a paid account and does not guarantee a
-    place, a launch date, or a particular feature. We use the Gmail address you
+    place, a launch date, or a particular feature. We use the email address you
     submit to contact you about access, as described in the Privacy Policy.
   </p>
 
@@ -208,8 +208,7 @@ const { appUrl } = getSiteConfig();
 
   <h2 id="contact">18. Contact</h2>
   <p>
-    Questions about these Terms: <a href={`mailto:${LEGAL.legalEmail}`}>{LEGAL.legalEmail}</a><br />
-    Account, billing, and product support: <a href={`mailto:${LEGAL.supportEmail}`}>{LEGAL.supportEmail}</a>
+    Questions about these Terms, your account, billing, or the product: <a href={`mailto:${LEGAL.supportEmail}`}>{LEGAL.supportEmail}</a>
   </p>
   <p>
     By using YTSchool you acknowledge that you have read these Terms of Service and

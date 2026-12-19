@@ -108,7 +108,7 @@ export function FeatureGroupSection({
                 <span className="h-2.5 w-2.5 rounded-full bg-muted-foreground/35" />
                 <span className="h-2.5 w-2.5 rounded-full bg-muted-foreground/35" />
                 <span className="ml-3 truncate text-[10px] text-muted-foreground">
-                  ytschool.app · {feature.label}
+                  ytschool.com · {feature.label}
                 </span>
               </div>
               <div className="aspect-[16/10] w-full bg-muted/40 p-6">

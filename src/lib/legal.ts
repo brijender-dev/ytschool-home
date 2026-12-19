@@ -4,7 +4,6 @@ export const LEGAL = {
   brand: 'YTSchool',
   siteUrl: 'https://ytschool.com',
   effectiveDate: '19 December 2026',
-  supportEmail: 'support@ytschool.app',
-  legalEmail: 'legal@ytschool.app',
+  supportEmail: 'support@ytschool.com',
   takedownEmail: 'takedown@ytschool.com',
 } as const;
