@@ -1,0 +1,88 @@
+---
+import MarketingLayout from './MarketingLayout.astro';
+
+interface RelatedLink {
+  href: string;
+  label: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  heading: string;
+  subtitle: string;
+  effectiveDate: string;
+  related?: RelatedLink[];
+}
+
+const {
+  title,
+  description,
+  canonical,
+  heading,
+  subtitle,
+  effectiveDate,
+  related = [],
+} = Astro.props;
+---
+
+<MarketingLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: heading,
+    description,
+    url: canonical,
+  }}
+>
+  <section class="border-b border-border bg-muted">
+    <div class="mx-auto w-full max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+      <p class="section-head__eyebrow">Legal</p>
+      <h1 class="mt-3 font-heading text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+        {heading}
+      </h1>
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+        {subtitle}
+      </p>
+      <p class="mt-4 text-sm text-muted-foreground">Effective {effectiveDate}</p>
+    </div>
+  </section>
+
+  <article class="legal-page prose-yts mx-auto w-full max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+    <slot />
+    {
+      related.length > 0 && (
+        <nav class="legal-page__related" aria-label="Related policies">
+          <h2>Related policies</h2>
+          <ul>
+            {related.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+  </article>
+</MarketingLayout>
+
+<style>
+  .legal-page :global(h2) {
+    scroll-margin-top: 5.5rem;
+  }
+
+  .legal-page__related {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .legal-page__related h2 {
+    margin-top: 0;
+  }
+</style>

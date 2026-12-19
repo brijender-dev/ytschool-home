@@ -32,3 +32,5 @@ npm run preview
 
 - Blog: `src/content/blog/*.mdx` → `/blog`
 - Docs: `src/content/docs/*.mdx` → `/docs`
+- Privacy Policy: `/privacy` (Google OAuth consent screen)
+- Terms of Service: `/terms` (Google OAuth consent screen)

@@ -132,7 +132,16 @@ export function WaitlistSection({
               className="absolute -left-[9999px] h-0 w-0 opacity-0"
             />
             <p className="mt-3 text-xs text-muted-foreground">
-              Use your Gmail — that&apos;s how you&apos;ll sign in when we launch.
+              Use your Gmail — that&apos;s how you&apos;ll sign in when we launch. By joining,
+              you agree to our{' '}
+              <a href="/privacy" className="underline underline-offset-2 hover:text-foreground">
+                Privacy Policy
+              </a>{' '}
+              and{' '}
+              <a href="/terms" className="underline underline-offset-2 hover:text-foreground">
+                Terms of Service
+              </a>
+              .
             </p>
             {status === 'error' && message ? (
               <p className="mt-2 text-sm text-destructive" role="alert">

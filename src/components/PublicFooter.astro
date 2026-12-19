@@ -24,6 +24,8 @@ const columns = [
   {
     title: 'Legal',
     links: [
+      { label: 'Privacy Policy', href: '/privacy' },
+      { label: 'Terms of Service', href: '/terms' },
       { label: 'Content Policy', href: `${appUrl}/content-policy` },
       { label: 'Disclaimer', href: `${appUrl}/disclaimer` },
       { label: 'Takedown Policy', href: `${appUrl}/takedown-policy` },
@@ -145,6 +147,11 @@ const socialLinks = [
 
     <div class="footer__meta">
       <p>&copy; {year} YTSchool. All rights reserved.</p>
+      <p class="footer__legal">
+        <a href="/privacy">Privacy Policy</a>
+        <span aria-hidden="true">·</span>
+        <a href="/terms">Terms of Service</a>
+      </p>
       <p class="footer__tagline">
         Built
         <span class="footer__heart-wrap" aria-hidden="true">
@@ -221,6 +228,7 @@ const socialLinks = [
 
   .footer__meta {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: var(--space-lg);
@@ -229,6 +237,24 @@ const socialLinks = [
     border-top: 1px solid var(--border);
     color: var(--muted-foreground);
     font-size: 0.8125rem;
+  }
+
+  .footer__legal {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+  }
+
+  .footer__legal a {
+    color: var(--muted-foreground);
+    text-decoration: none;
+  }
+
+  .footer__legal a:hover {
+    color: var(--foreground);
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
 
   .footer__tagline {
